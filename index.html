@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro Quintero-Sanchez | Photo Gallery &amp; Portfolio</title>
+    <meta name="description" content="Pedro Quintero-Sanchez's official photo gallery and portfolio. Browse a curated collection of photographs by Pedro Quintero-Sanchez.">
+    <meta name="keywords" content="Pedro Quintero-Sanchez, photo gallery, photography, portfolio, Pedro Quintero Sanchez">
+    <meta name="author" content="Pedro Quintero-Sanchez">
+    <link rel="canonical" href="https://pedroquinterosanchez.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Pedro Quintero-Sanchez | Photo Gallery &amp; Portfolio">
+    <meta property="og:description" content="Browse the official photo gallery of Pedro Quintero-Sanchez. A curated collection of photographs and visual stories.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pedroquinterosanchez.com/">
+    <meta property="og:image" content="https://pedroquinterosanchez.com/og-image.jpg">
+    <meta property="og:site_name" content="Pedro Quintero-Sanchez Photography">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Pedro Quintero-Sanchez | Photo Gallery &amp; Portfolio">
+    <meta name="twitter:description" content="Browse the official photo gallery of Pedro Quintero-Sanchez.">
+    <meta name="twitter:image" content="https://pedroquinterosanchez.com/og-image.jpg">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "name": "Pedro Quintero-Sanchez Photo Gallery",
+                "url": "https://pedroquinterosanchez.com/",
+                "description": "Official photo gallery and portfolio of Pedro Quintero-Sanchez"
+            },
+            {
+                "@type": "Person",
+                "name": "Pedro Quintero-Sanchez",
+                "url": "https://pedroquinterosanchez.com/",
+                "description": "Photographer and visual artist",
+                "sameAs": [
+                    "https://instagram.com/pedroquinterosanchez",
+                    "https://twitter.com/pedroquinterosanchez",
+                    "https://linkedin.com/in/pedroquinterosanchez"
+                ]
+            },
+            {
+                "@type": "ImageGallery",
+                "name": "Pedro Quintero-Sanchez Photo Gallery",
+                "description": "A curated collection of photographs by Pedro Quintero-Sanchez",
+                "author": {
+                    "@type": "Person",
+                    "name": "Pedro Quintero-Sanchez"
+                }
+            }
+        ]
+    }
+    </script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="modern">
+
+    <!-- ===== TOP BAR WITH TOGGLE ===== -->
+    <div class="top-bar">
+        <div class="toggle-container">
+            <span class="toggle-label toggle-label--retro">90s-fy</span>
+            <label class="toggle-switch">
+                <input type="checkbox" id="modeToggle" checked>
+                <span class="toggle-slider"></span>
+            </label>
+            <span class="toggle-label toggle-label--modern">Modernize</span>
+        </div>
+    </div>
+
+    <!-- ===== MODERN MODE ===== -->
+    <div class="modern-mode">
+        <header class="modern-header">
+            <h1 class="modern-title">Pedro Quintero-Sanchez</h1>
+            <p class="modern-subtitle">Photo Gallery</p>
+            <nav class="modern-nav">
+                <a href="#" class="modern-nav-link modern-nav-active" data-section="modernGallery">Gallery</a>
+                <a href="#" class="modern-nav-link" data-section="modernAbout">About</a>
+            </nav>
+            <div class="layout-switcher">
+                <button class="layout-btn active" data-layout="snake" aria-label="Snake layout">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M2 4h16v2H2zM2 9h16v2H2zM2 14h16v2H2z"/>
+                    </svg>
+                </button>
+                <button class="layout-btn" data-layout="grid" aria-label="Grid layout">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <rect x="2" y="2" width="5" height="5"/><rect x="9" y="2" width="5" height="5"/><rect x="2" y="9" width="5" height="5"/><rect x="9" y="9" width="5" height="5"/>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="modern-gallery" id="modernGallery">
+            <section class="gallery-section snake-layout" aria-label="Photo gallery by Pedro Quintero-Sanchez">
+                <!-- Row 1: flows right -->
+                <div class="snake-row">
+                    <figure class="gallery-item" data-index="0">
+                        <img src="https://picsum.photos/seed/pqs1/600/400" alt="Photograph by Pedro Quintero-Sanchez - Urban landscape at sunset" loading="lazy">
+                        <figcaption>Urban Sunset</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-index="1">
+                        <img src="https://picsum.photos/seed/pqs2/600/500" alt="Photograph by Pedro Quintero-Sanchez - Mountain peaks in morning fog" loading="lazy">
+                        <figcaption>Morning Fog</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-index="2">
+                        <img src="https://picsum.photos/seed/pqs3/600/450" alt="Photograph by Pedro Quintero-Sanchez - Ocean waves crashing on rocks" loading="lazy">
+                        <figcaption>Crashing Waves</figcaption>
+                    </figure>
+                </div>
+                <!-- Row 2: flows left -->
+                <div class="snake-row">
+                    <figure class="gallery-item" data-index="3">
+                        <img src="https://picsum.photos/seed/pqs4/600/380" alt="Photograph by Pedro Quintero-Sanchez - City street at night with neon lights" loading="lazy">
+                        <figcaption>Neon Nights</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-index="4">
+                        <img src="https://picsum.photos/seed/pqs5/600/420" alt="Photograph by Pedro Quintero-Sanchez - Forest trail in autumn" loading="lazy">
+                        <figcaption>Autumn Trail</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-index="5">
+                        <img src="https://picsum.photos/seed/pqs6/600/460" alt="Photograph by Pedro Quintero-Sanchez - Portrait in natural light" loading="lazy">
+                        <figcaption>Natural Light</figcaption>
+                    </figure>
+                </div>
+                <!-- Row 3: flows right -->
+                <div class="snake-row">
+                    <figure class="gallery-item" data-index="6">
+                        <img src="https://picsum.photos/seed/pqs7/600/400" alt="Photograph by Pedro Quintero-Sanchez - Desert dunes at golden hour" loading="lazy">
+                        <figcaption>Golden Dunes</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-index="7">
+                        <img src="https://picsum.photos/seed/pqs8/600/440" alt="Photograph by Pedro Quintero-Sanchez - Reflections in still water" loading="lazy">
+                        <figcaption>Still Water</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-index="8">
+                        <img src="https://picsum.photos/seed/pqs9/600/390" alt="Photograph by Pedro Quintero-Sanchez - Architectural details of modern building" loading="lazy">
+                        <figcaption>Architecture</figcaption>
+                    </figure>
+                </div>
+                <!-- Row 4: flows left -->
+                <div class="snake-row">
+                    <figure class="gallery-item" data-index="9">
+                        <img src="https://picsum.photos/seed/pqs10/600/410" alt="Photograph by Pedro Quintero-Sanchez - Wildflowers in a meadow" loading="lazy">
+                        <figcaption>Wildflowers</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-index="10">
+                        <img src="https://picsum.photos/seed/pqs11/600/450" alt="Photograph by Pedro Quintero-Sanchez - Snow-covered rooftops" loading="lazy">
+                        <figcaption>Winter Rooftops</figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-index="11">
+                        <img src="https://picsum.photos/seed/pqs12/600/430" alt="Photograph by Pedro Quintero-Sanchez - Candid street photography" loading="lazy">
+                        <figcaption>Street Stories</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </main>
+
+        <!-- Modern About Section -->
+        <section class="modern-about" id="modernAbout" style="display:none;">
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="https://picsum.photos/seed/pedroavatar/400/400" alt="Pedro Quintero-Sanchez - Photographer">
+                </div>
+                <div class="about-text">
+                    <h2 class="about-heading">About Pedro</h2>
+                    <p>I'm Pedro Quintero-Sanchez, a photographer passionate about capturing the beauty hidden in everyday moments. From sweeping landscapes to intimate street scenes, I believe every frame tells a story worth sharing.</p>
+                    <p>I started with a disposable camera as a kid and never stopped chasing light. Today I shoot landscapes, portraits, street photography, and architecture &mdash; always looking for that perfect intersection of light, shadow, and emotion.</p>
+                    <p>When I'm not behind the lens, you'll find me exploring new cities, hiking trails at dawn, or editing late into the night with too much coffee.</p>
+                    <div class="about-contact">
+                        <a href="mailto:pedro@pedroquinterosanchez.com" class="about-link">Get in touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="modern-footer">
+            <p>&copy; 2025 Pedro Quintero-Sanchez. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- ===== 90s RETRO MODE (GeoCities Chaos) ===== -->
+    <div class="retro-mode">
+        <!-- Marquee welcome -->
+        <div class="retro-marquee">
+            <span>~*~*~ Welcome to Pedro's AWESOME Photo Gallery!!! ~*~*~ You have reached the COOLEST page on the web!!! ~*~*~ Last updated: October 11, 1997 ~*~*~ Sign my guestbook!!! ~*~*~</span>
+        </div>
+
+        <!-- Under Construction banner -->
+        <div class="retro-construction">
+            <span class="construction-icon">&#128679;</span>
+            <span class="blink" style="color:#ff0; font-size:18px;">!! UNDER CONSTRUCTION !!</span>
+            <span class="construction-icon">&#128679;</span>
+        </div>
+
+        <!-- Title -->
+        <div style="text-align:center; padding: 10px 0;">
+            <h1 class="retro-title rainbow-text">~*~ Pedro's Photo Gallery ~*~</h1>
+            <br>
+            <span style="color:#00ffff; font-family:'Comic Sans MS',cursive; font-size:14px;">The best photos on the World Wide Web!!!</span>
+            <br><br>
+        </div>
+
+        <!-- Flame divider -->
+        <div class="flame-divider"></div>
+
+        <!-- Navigation -->
+        <div style="text-align:center; padding: 8px 0;">
+            <span style="font-family: Arial, sans-serif; font-size: 14px;">
+                <a href="#" class="retro-nav-link retro-link" data-section="gallery" id="retroHomeBtn">[ Home ]</a> &nbsp;
+                <a href="#" class="retro-nav-link retro-link" data-section="gallery">[ Photos ]</a> &nbsp;
+                <a href="#" class="retro-nav-link retro-link" data-section="about">[ About Me ]</a> &nbsp;
+                <a href="#" class="retro-nav-link retro-link" data-section="guestbook">[ Guestbook ]</a> &nbsp;
+                <a href="mailto:pedro@pedroquinterosanchez.com" class="retro-link">[ Email Me!! ]</a>
+            </span>
+        </div>
+
+        <!-- Rainbow HR -->
+        <div class="rainbow-hr"></div>
+
+        <!-- Gallery View -->
+        <div id="retroGalleryView" style="padding: 0 20px;">
+
+            <p style="color:#00ff00; font-family: 'Times New Roman', serif; font-size: 18px; text-align: center;">
+                <b>Welcome to my gallery!!</b> I take photos of all kinds of stuff.
+                <br>Scroll down to see them all!!!
+            </p>
+            <br>
+
+            <!-- Visitor Counter -->
+            <div class="retro-counter-box">
+                <span style="color:#ffff00; font-family: Arial, sans-serif; font-size: 12px;">You are visitor #</span>
+                <span id="visitorCount" class="retro-counter-digits">000000</span>
+                <span style="color:#ffff00; font-family: Arial, sans-serif; font-size: 12px;"> to this page!</span>
+            </div>
+            <br>
+
+            <!-- Flame divider -->
+            <div class="flame-divider"></div>
+
+            <br>
+            <center>
+                <span style="color:#ff00ff; font-family: 'Comic Sans MS', cursive; font-size: 20px;"><b>~*~ My Photos ~*~</b></span>
+            </center>
+            <br>
+
+            <!-- Photo table (intentionally "wrong" table layout) -->
+            <table class="retro-photo-table" align="center" border="3" cellpadding="8" cellspacing="4" bgcolor="#000033">
+                <tr>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs1/200/150" alt="Photo by Pedro Quintero-Sanchez - Urban sunset" class="retro-photo-img">
+                        <br>
+                        <span style="color:#ffff00; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Urban Sunset</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">So pretty!!! :-)</span>
+                    </td>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs2/200/150" alt="Photo by Pedro Quintero-Sanchez - Morning fog" class="retro-photo-img">
+                        <br>
+                        <span style="color:#00ffff; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Morning Fog</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">Woke up at 4am for this!!</span>
+                    </td>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs3/200/150" alt="Photo by Pedro Quintero-Sanchez - Crashing waves" class="retro-photo-img">
+                        <br>
+                        <span style="color:#ff69b4; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Crashing Waves</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">The ocean is AWESOME</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs4/200/150" alt="Photo by Pedro Quintero-Sanchez - Neon nights" class="retro-photo-img">
+                        <br>
+                        <span style="color:#00ff00; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Neon Nights</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">City lights rule!!</span>
+                    </td>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs5/200/150" alt="Photo by Pedro Quintero-Sanchez - Autumn trail" class="retro-photo-img">
+                        <br>
+                        <span style="color:#ff6600; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Autumn Trail</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">Fall is the best season</span>
+                    </td>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs6/200/150" alt="Photo by Pedro Quintero-Sanchez - Natural light portrait" class="retro-photo-img">
+                        <br>
+                        <span style="color:#ffff00; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Natural Light</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">Window light = best light</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs7/200/150" alt="Photo by Pedro Quintero-Sanchez - Golden dunes" class="retro-photo-img">
+                        <br>
+                        <span style="color:#ff00ff; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Golden Dunes</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">Desert vibes :-D</span>
+                    </td>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs8/200/150" alt="Photo by Pedro Quintero-Sanchez - Still water" class="retro-photo-img">
+                        <br>
+                        <span style="color:#00ffff; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Still Water</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">Mirror mirror...</span>
+                    </td>
+                    <td align="center">
+                        <img src="https://picsum.photos/seed/pqs9/200/150" alt="Photo by Pedro Quintero-Sanchez - Architecture" class="retro-photo-img">
+                        <br>
+                        <span style="color:#00ff00; font-family: 'Comic Sans MS', cursive; font-size: 13px;"><b>Architecture</b></span>
+                        <br><span style="color:#cccccc; font-size: 11px;">Cool building!!</span>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+
+            <!-- More photos as stacked items below the table -->
+            <center>
+                <table border="0" cellpadding="4">
+                    <tr>
+                        <td align="center">
+                            <img src="https://picsum.photos/seed/pqs10/200/150" alt="Photo by Pedro Quintero-Sanchez - Wildflowers" class="retro-photo-img">
+                        </td>
+                        <td align="center">
+                            <img src="https://picsum.photos/seed/pqs11/200/150" alt="Photo by Pedro Quintero-Sanchez - Winter rooftops" class="retro-photo-img">
+                        </td>
+                        <td align="center">
+                            <img src="https://picsum.photos/seed/pqs12/200/150" alt="Photo by Pedro Quintero-Sanchez - Street stories" class="retro-photo-img">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"><span style="color:#ff69b4; font-family: 'Comic Sans MS', cursive; font-size: 12px;">Wildflowers</span></td>
+                        <td align="center"><span style="color:#00ffff; font-family: 'Comic Sans MS', cursive; font-size: 12px;">Winter Rooftops</span></td>
+                        <td align="center"><span style="color:#ffff00; font-family: 'Comic Sans MS', cursive; font-size: 12px;">Street Stories</span></td>
+                    </tr>
+                </table>
+            </center>
+
+            <br>
+            <div class="rainbow-hr"></div>
+            <br>
+
+            <!-- Quote of the day -->
+            <div style="text-align:center; padding: 10px;">
+                <span style="color:#ff69b4; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold;">** JOKE OF THE DAY **</span>
+                <br><br>
+                <span style="color:#00ff00; font-family: 'Comic Sans MS', cursive; font-size: 15px;" id="retroQuote">"I told my wife she was drawing her eyebrows too high. She looked surprised."</span>
+                <br>
+                <span style="color:#808080; font-size: 12px;" id="retroQuoteAttr">-- Anonymous</span>
+            </div>
+
+            <br>
+            <div class="flame-divider"></div>
+            <br>
+
+            <!-- Spinning email + links -->
+            <div style="text-align:center;">
+                <span class="spin-icon">&#9993;</span>
+                <a href="mailto:pedro@pedroquinterosanchez.com" class="retro-link" style="font-size:16px; color:#ffff00;">
+                    Email me!!!
+                </a>
+                <span class="spin-icon">&#9993;</span>
+                <br><br>
+                <span style="color:#00ffff; font-family: 'Comic Sans MS', cursive; font-size: 13px;">
+                    <a href="#" class="retro-nav-link retro-link" data-section="guestbook" style="color:#00ff00;">Sign my Guestbook!!</a>
+                    &nbsp; | &nbsp;
+                    <span class="blink" style="color:#ff0000;">NEW!!</span>
+                </span>
+            </div>
+
+            <br>
+            <div class="rainbow-hr"></div>
+
+            <!-- Webring -->
+            <div style="text-align:center; padding: 12px 0;">
+                <table border="1" cellpadding="6" align="center" bgcolor="#000066" style="border-color: #333399;">
+                    <tr>
+                        <td align="center">
+                            <span style="color:#ffff00; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold;">
+                                &#127760; Photography Web Ring &#127760;
+                            </span>
+                            <br>
+                            <span style="font-size:12px;">
+                                <a href="#" class="retro-link" style="color:#00ffff;">&lt;&lt; Prev</a>
+                                &nbsp; | &nbsp;
+                                <a href="#" class="retro-link" style="color:#00ffff;">Random</a>
+                                &nbsp; | &nbsp;
+                                <a href="#" class="retro-link" style="color:#00ffff;">Next &gt;&gt;</a>
+                            </span>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+            <br>
+            <footer style="text-align:center; padding: 10px 0;">
+                <span style="color:#808080; font-family: 'Times New Roman', serif; font-size: 12px;">
+                    Copyright &copy; 1997 Pedro Quintero-Sanchez. All rights reserved.
+                    <br>
+                    Best viewed with <span style="color:#00ffff;">Netscape Navigator 3.0</span> at 800x600
+                    <br>
+                    Made on a <span style="color:#00ff00;">Macintosh</span> &#127822;
+                </span>
+            </footer>
+        </div>
+
+        <!-- About View -->
+        <div id="retroAboutView" style="display:none; padding: 0 20px;">
+            <div class="flame-divider"></div>
+            <br>
+            <center>
+                <span style="color:#00ffff; font-family: 'Comic Sans MS', cursive; font-size: 22px;"><b>~*~ About Me ~*~</b></span>
+            </center>
+            <br>
+
+            <table border="2" cellpadding="12" align="center" bgcolor="#000044" style="border-color: #333399; max-width: 600px;">
+                <tr>
+                    <td>
+                        <center>
+                            <img src="https://picsum.photos/seed/pedroavatar/150/150" alt="Pedro Quintero-Sanchez" style="border: 3px ridge #666699; border-radius: 0;">
+                        </center>
+                        <br>
+                        <span style="color:#ffff00; font-family: 'Comic Sans MS', cursive; font-size: 16px;"><b>Hi there!!! I'm Pedro!!</b></span>
+                        <br><br>
+                        <span style="color:#00ff00; font-family: 'Times New Roman', serif; font-size: 15px;">
+                            Welcome to my corner of the World Wide Web!! I'm <b style="color:#00ffff;">Pedro Quintero-Sanchez</b>, a photographer who loves capturing the beauty of everyday life.
+                        </span>
+                        <br><br>
+                        <span style="color:#ff69b4; font-family: Arial, sans-serif; font-size: 14px; font-weight: bold;">** Things I like: **</span>
+                        <br>
+                        <span style="color:#cccccc; font-family: 'Comic Sans MS', cursive; font-size: 13px;">
+                            &#9733; Photography (duh!!)<br>
+                            &#9733; Sunsets &amp; sunrises<br>
+                            &#9733; Exploring new places<br>
+                            &#9733; Street photography<br>
+                            &#9733; Making this website look COOL :-D
+                        </span>
+                        <br><br>
+                        <span style="color:#ffff00; font-family: 'Times New Roman', serif; font-size: 14px;">
+                            I started taking photos when I was just a kid with a disposable camera. Now I shoot with real gear but the excitement is still the same!! Every photo tells a story and I want to share those stories with YOU!!
+                        </span>
+                        <br><br>
+                        <div class="rainbow-hr"></div>
+                        <br>
+                        <center>
+                            <span style="color:#00ffff; font-family: 'Comic Sans MS', cursive; font-size: 13px;">
+                                Want to say hi? <a href="mailto:pedro@pedroquinterosanchez.com" class="retro-link" style="color:#ffff00;">Email me!!!</a>
+                                <br>
+                                Or <a href="#" class="retro-nav-link retro-link" data-section="guestbook" style="color:#00ff00;">sign my guestbook!!</a>
+                            </span>
+                        </center>
+                    </td>
+                </tr>
+            </table>
+
+            <br>
+            <div style="text-align:center;">
+                <a href="#" class="retro-link retro-nav-link" data-section="gallery" style="color:#00ffff; font-size: 14px;">&laquo;&laquo; Back to Photos &raquo;&raquo;</a>
+            </div>
+            <br>
+        </div>
+
+        <!-- Guestbook View -->
+        <div id="retroGuestbookView" style="display:none; padding: 0 20px;">
+            <div class="flame-divider"></div>
+            <br>
+            <center>
+                <span style="color:#ff00ff; font-family: 'Comic Sans MS', cursive; font-size: 22px;"><b>~*~ Guestbook ~*~</b></span>
+            </center>
+            <br>
+            <p style="color:#00ff00; font-family: 'Comic Sans MS', cursive; font-size: 14px; text-align: center;">
+                Leave me a message!! I read EVERY single one!!! :-D
+            </p>
+            <br>
+
+            <div class="retro-guestbook">
+                <form class="guestbook-form" id="guestbookForm">
+                    <label for="gbName">Your Name:</label>
+                    <input type="text" id="gbName" name="name" required maxlength="50" placeholder="Enter your name...">
+                    <br><br>
+                    <label for="gbMessage">Message:</label>
+                    <textarea id="gbMessage" name="message" required maxlength="500" placeholder="Write something nice..."></textarea>
+                    <br><br>
+                    <button type="submit" id="gbSubmit">&#9997; Sign Guestbook!! &#9997;</button>
+                    <div class="guestbook-status" id="gbStatus"></div>
+                </form>
+
+                <br>
+                <div class="rainbow-hr"></div>
+                <br>
+
+                <center><span style="color:#ffff00; font-family: 'Comic Sans MS', cursive; font-size: 16px;"><b>Previous Entries:</b></span></center>
+                <br>
+                <div class="guestbook-entries" id="guestbookEntries">
+                    <div class="guestbook-loading">Loading entries...</div>
+                </div>
+
+                <br>
+                <div style="text-align:center;">
+                    <a href="#" class="retro-link retro-nav-link" data-section="gallery" style="color:#00ffff; font-size: 14px;">&laquo;&laquo; Back to Photos &raquo;&raquo;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
